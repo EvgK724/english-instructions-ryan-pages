@@ -1,15 +1,15 @@
 {
-  "version": "20261108-5",
+  "version": "20261212-1",
   "assets": [
     {
       "path": "./app-shell.txt",
-      "bytes": 7598,
-      "sha256": "302345bf429dc4c0ce49ba55592f435c22e3eeb4419011888643c93f8f8711ac"
+      "bytes": 10697,
+      "sha256": "290e28475a08413f8059adb1e9a38933e3a1891a827f9ed408dc3683acc44a90"
     },
     {
       "path": "./app.js",
-      "bytes": 9867,
-      "sha256": "d271ab007067e6e7ae48ecd03f3fd12aec6c5bd4094fbb7f8647197e4c58f7c2"
+      "bytes": 11971,
+      "sha256": "9a53e9b811f87005307deb4269798cae46a1618fea6cae50b75003fa66cb641c"
     },
     {
       "path": "./audio/01.mp3",
@@ -77,54 +77,69 @@
       "sha256": "fa2d219d7b3fdd60f271707cea75f8a4d1990ab65fbe7dad4bb8bd4ab71ef757"
     },
     {
+      "path": "./dawn.webp",
+      "bytes": 96518,
+      "sha256": "26cc2a9bcff33b6058f345992ee08dd8d3de15cb9e495cf6fcf983bd10a696d5"
+    },
+    {
       "path": "./fonts/OFL.txt",
       "bytes": 4394,
       "sha256": "ff532f9e8789f09a9fdffc3c0954eedfb0a48be77b2e2eb90f5f82e4f347f50c"
     },
     {
-      "path": "./fonts/golos-bold.ttf",
-      "bytes": 64164,
-      "sha256": "7a65aef4e473695804f3f52eda88f76c9fe9da271730aa11de8c786aa8bb9bf0"
-    },
-    {
-      "path": "./fonts/golos-regular.ttf",
-      "bytes": 64240,
-      "sha256": "7c255885e99e7df35f846074e6b780ee166a725e565e3a67f760dd12f4e5b77a"
+      "path": "./fonts/golos.ttf",
+      "bytes": 180364,
+      "sha256": "7beaf350d662e9304e61f0781d90ff340ed013c04b2e56607a160db444be2a4c"
     },
     {
       "path": "./icon-180.png",
-      "bytes": 1947,
-      "sha256": "8f56930fce70f399c03ad5151efb456fb45d0d0aa8f0ab87d8163cce0dbca217"
+      "bytes": 3300,
+      "sha256": "8464305bb8e18ee3c48b27cef287539b9b738378ca78301bda59307d4d082510"
     },
     {
       "path": "./icon-192.png",
-      "bytes": 2123,
-      "sha256": "ebd1415882e5465fbeedaca0bc902a9d8391e49c68bb814092fdecbac5000f7b"
+      "bytes": 3722,
+      "sha256": "8360fe119d377796d451bd18b6bd8eecda6257fe0a4a21513a9da52edd9f964b"
     },
     {
       "path": "./icon-512.png",
-      "bytes": 2179,
-      "sha256": "d6ecac4ed9ba57eefc178823a295de5971f105efaf836b0a7f05c54fe560eca2"
+      "bytes": 14008,
+      "sha256": "5cc094977170469055f0138fb5cebee06cc016d43288a10d375891dc7526169c"
     },
     {
       "path": "./icon-maskable.png",
-      "bytes": 2179,
-      "sha256": "d6ecac4ed9ba57eefc178823a295de5971f105efaf836b0a7f05c54fe560eca2"
+      "bytes": 14008,
+      "sha256": "5cc094977170469055f0138fb5cebee06cc016d43288a10d375891dc7526169c"
     },
     {
       "path": "./manifest.webmanifest",
       "bytes": 567,
-      "sha256": "689ec416b8795878a112bf3b9b1300011ba5fb4e98e79be47794f65b39cef3de"
+      "sha256": "b541e356955fa1a9ee4863bf890359e52cf8094bfa7ad596e3178c7d5ffa2fbd"
+    },
+    {
+      "path": "./night.webp",
+      "bytes": 95910,
+      "sha256": "e88034e9cdcdf1e1aa59dcfab0b482c98a30910f35069870a8f4e5dba20dc8ee"
     },
     {
       "path": "./offline.js",
-      "bytes": 5886,
-      "sha256": "3dded5634cbe5d916f29d42361b040b31e08322caa407a8cebb14a1382b65e56"
+      "bytes": 6191,
+      "sha256": "ab64eeb67bee8c069b102af8d9c64533bc143f62e721e01964d9835b723fd738"
     },
     {
       "path": "./style.css",
-      "bytes": 9173,
-      "sha256": "564e472e0b495a96d62ce073301e7ccdf129f74ec79e5998f5ae5afec772873f"
+      "bytes": 14971,
+      "sha256": "4f04444957ade1b0f6700906cdd04f7357942fbdaedc2130eee8cc8c110ca5d0"
+    },
+    {
+      "path": "./sunset.webp",
+      "bytes": 96308,
+      "sha256": "a0b81dd217b2b9520c3c01b3eab5d5be368299a6967e358e4500db250f70d724"
+    },
+    {
+      "path": "./waves.js",
+      "bytes": 1930,
+      "sha256": "6107585d62d45ef82c4cc3df8ef6ce7cbd8bb194451c114d5f919dad32c4eff3"
     }
   ]
 }

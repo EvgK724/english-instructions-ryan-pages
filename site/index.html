@@ -2,40 +2,107 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#154ab5"><meta name="description" content="Английский шаг за шагом: 12 выражений для инструкций, объяснений и вопросов.">
+<meta name="theme-color" content="#0c1320"><meta name="description" content="Английский шаг за шагом: 12 выражений для инструкций, объяснений и вопросов.">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="English">
 <title>English — шаг за шагом</title><link rel="icon" href="./icon-192.png" type="image/png"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="manifest" href="./manifest.webmanifest" crossorigin="use-credentials"><link rel="stylesheet" href="./style.css">
 </head>
-<body data-theme="blue">
+<body>
 <main id="app" aria-label="Английские выражения">
-<article id="card" aria-labelledby="phrase">
-<header class="card-header"><p id="group">Порядок действий</p><button id="menu" class="position" aria-label="Открыть 12 карточек и помощь"><span id="counter">01 / 12</span><span aria-hidden="true">≡</span></button></header>
-<section id="story" class="story">
-<h1 id="phrase" lang="en">The first thing you do is…</h1>
-<p id="meaning" class="meaning">Первое, что нужно сделать, — …</p>
-<div class="example"><p class="eyebrow">Например</p><p id="example" lang="en">The first thing you do is open the app.</p></div>
-<div class="audio-row"><button id="listen" class="audio-button" aria-label="Слушать выражение и пример. Голос Ryan"><span id="play-icon" aria-hidden="true"></span><span id="play-label">Слушать · Ryan</span></button><button id="restart" class="restart" aria-label="Слушать с начала" title="С начала" disabled>↺</button></div>
-<p id="audio-error" class="error" role="status" hidden></p>
-</section>
-<nav class="card-nav" aria-label="Перелистывание карточек"><button id="previous" class="arrow" aria-label="Предыдущая карточка" disabled>←</button><button id="offline-shortcut" class="offline-shortcut" aria-label="Сохранить карточки и Ryan для занятий без интернета">↓ Сохранить офлайн</button><button id="next" class="arrow" aria-label="Следующая карточка">→</button></nav>
-</article>
+  <header class="toolbar">
+    <div class="brand">
+      <svg viewBox="0 0 50 42" aria-hidden="true">
+        <circle cx="33" cy="10" r="7.8" fill="#ffb575"/>
+        <path d="M1 36 18 6Q20 2 22.5 6L31 21 25 31 20.5 22 12 36Z" fill="#78baff"/>
+        <path d="M18 36 31.5 15Q33 12 35 15L49 36H38L33 28 28 36Z" fill="#badaff"/>
+      </svg>
+      Шаг за шагом
+    </div>
+    <div class="tools">
+      <button id="offline-shortcut" aria-label="Сохранить офлайн" title="Сохранить офлайн" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16a4.7 4.7 0 0 1 .7-9.1 6.6 6.6 0 0 1 12.6 1.3 4.3 4.3 0 0 1 .6 8.2"/><path class="download" d="M12 11v10m-4-4 4 4 4-4"/><path class="check" d="m8 16 3 3 5-6"/></svg>
+        <span id="offline-label">Сохранить офлайн</span>
+      </button>
+      <button id="size" aria-pressed="false" aria-label="Крупный текст" title="Крупный текст">Аа</button>
+      <button id="guide" aria-haspopup="dialog" aria-label="Как учиться и подсказка к карточке" title="Как учиться">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3.1 3.1 0 1 1 4.6 2.6c-1.2.7-1.6 1.1-1.6 2.4"/><circle cx="12" cy="17.3" r="1" fill="currentColor" stroke="none"/></svg>
+      </button>
+    </div>
+  </header>
+  <article id="card" aria-labelledby="phrase">
+    <div class="scene" aria-hidden="true">
+      <img src="./dawn.webp" alt="" class="visible" fetchpriority="high">
+      <img src="./sunset.webp" alt="" fetchpriority="low">
+      <img src="./night.webp" alt="" fetchpriority="low">
+      <span class="meteor"></span>
+    </div>
+    <header class="card-header">
+      <div class="topic">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>
+        <p id="group">Порядок действий</p>
+      </div>
+      <button id="menu" class="position" aria-haspopup="dialog" aria-label="Открыть 12 карточек и помощь" title="Все карточки">
+        <span id="counter">01 / 12</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.2M3 12h.2M3 18h.2"/></svg>
+      </button>
+    </header>
+    <section id="story">
+      <div class="intro-text">
+        <h1 id="phrase" lang="en">The first thing you do is…</h1>
+        <p id="meaning">Первое, что нужно сделать, — …</p>
+      </div>
+      <div class="example">
+        <p class="eyebrow">Пример</p>
+        <p id="example" lang="en">The first thing you do is open the app.</p>
+      </div>
+    </section>
+    <div class="audio-row">
+      <button id="listen" aria-label="Слушать выражение и пример. Голос Ryan">
+        <span id="play-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 4.8Q5 1.5 8 3L20 10.3Q22.5 12 20 13.7L8 21Q5 22.5 5 19.2Z"/></svg>
+          <svg viewBox="0 0 24 24"><rect x="5" y="3" width="5" height="18" rx="1.6"/><rect x="14" y="3" width="5" height="18" rx="1.6"/></svg>
+        </span>
+        <span id="play-label">Слушать · Ryan</span>
+      </button>
+      <div class="wave" aria-hidden="true">
+        <svg viewBox="0 0 200 40" preserveAspectRatio="none">
+          <defs><linearGradient id="fill"><stop offset="0" stop-color="var(--orange)"/><stop offset="0" stop-color="var(--blue)"/></linearGradient></defs>
+          <path id="bars" stroke="url(#fill)" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span id="duration"></span>
+      </div>
+      <button id="restart" aria-label="Слушать с начала" title="С начала">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10a8.5 8.5 0 1 1 2.2 8M3.5 4v6h6"/></svg>
+      </button>
+    </div>
+    <p id="audio-error" class="error" role="status" hidden></p>
+  </article>
+  <nav class="card-nav" aria-label="Перелистывание карточек">
+    <button id="previous" aria-label="Предыдущая карточка" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+    </button>
+    <button id="progress" aria-label="Выбрать карточку" aria-haspopup="dialog"></button>
+    <button id="next" aria-label="Следующая карточка">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10a8.5 8.5 0 1 1 2.2 8M3.5 4v6h6"/></svg>
+    </button>
+  </nav>
 </main>
 <p id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
 <audio id="audio" preload="none"></audio>
 <dialog id="overview" aria-labelledby="dialog-title">
-<div class="dialog-head"><h2 id="dialog-title">Шаг за шагом</h2><button id="close" class="close" aria-label="Закрыть">×</button></div>
-<div class="section-tabs" role="tablist" aria-label="Разделы"><button id="tab-contents" role="tab" aria-selected="true" aria-controls="contents">Карточки</button><button id="tab-help" role="tab" aria-selected="false" aria-controls="help" tabindex="-1">Как учиться</button><button id="tab-install" role="tab" aria-selected="false" aria-controls="install" tabindex="-1">На iPhone</button></div>
+<div class="dialog-tools"><div class="dialog-head"><h2 id="dialog-title">Шаг за шагом</h2><button id="close" class="close" aria-label="Закрыть">×</button></div>
+<div class="section-tabs" role="tablist" aria-label="Разделы"><button id="tab-contents" role="tab" aria-selected="true" aria-controls="contents">Карточки</button><button id="tab-help" role="tab" aria-selected="false" aria-controls="help" tabindex="-1">Как учиться</button><button id="tab-install" role="tab" aria-selected="false" aria-controls="install" tabindex="-1">Офлайн</button></div></div>
 <section id="contents" role="tabpanel" aria-labelledby="tab-contents"><div id="card-list"></div></section>
 <section id="help" role="tabpanel" aria-labelledby="tab-help" hidden>
-<p class="intro">Объясните. Покажите. Уточните.</p>
+<p class="intro">Как запомнить выражение</p>
 <p>Прочитайте выражение и пример. Нажмите «Слушать», повторите за Ryan, затем придумайте свою инструкцию. Можно заниматься по шесть выражений за раз.</p>
 <h3>На этой карточке</h3><p id="note"></p>
-<h3>Как листать</h3><p>Смахните влево или вправо либо нажмите стрелку. На клавиатуре работают ←, →, Home и End. Номер вверху открывает список. Позиция сохраняется в этом браузере.</p>
+<h3>Как листать</h3><p>Смахните влево или вправо либо нажмите стрелку. На клавиатуре работают ←, →, Home и End. Номер вверху открывает список. «Аа» меняет размер текста. Позиция сохраняется в этом браузере.</p>
 <h3>Об этой подборке</h3><p>12 выражений из присланного фрагмента Englex «Functional language: giving instructions». Русские пояснения и новые примеры подготовлены для этой подборки. Это не полный курс.</p>
 <p class="hint">Учебная синтезированная озвучка: Microsoft Ryan, британский английский. По нажатию звучат выражение и пример. Повторное нажатие ставит запись на паузу; ↺ начинает её заново. При смене карточки звук останавливается.</p>
 </section>
 <section id="install" role="tabpanel" aria-labelledby="tab-install" hidden>
-<p class="intro">Даже без интернета.</p><p id="offline-status" role="status">Проверяем возможность сохранения…</p><button id="save-offline" class="save-offline" disabled>Сохранить весь набор</button><button id="reload-offline" class="save-offline" hidden>Открыть обновление</button><h3>На экран Домой</h3><ol><li>Откройте эту страницу в Safari.</li><li>Откройте сайт именно в Safari. Нажмите «Поделиться» (при необходимости сначала откройте меню страницы). Если пункта «На экран Домой» нет, внизу списка выберите «Изменить действия» и добавьте его.</li><li>Выберите «На экран Домой», включите «Открывать как веб-приложение», если этот переключатель есть, и нажмите «Добавить».</li></ol><p>Сначала откройте приложение с интернетом и нажмите «Сохранить весь набор». Дождитесь подтверждения. После добавления на экран Домой откройте его с иконки и ещё раз проверьте сохранение: Safari и установленное приложение могут хранить данные отдельно.</p><p class="hint">Офлайн-набор хранится только на этом устройстве. iOS может удалить данные при нехватке места; очистка данных сайта также удалит набор. После длительного перерыва проверьте готовность с интернетом. Первое открытие и сохранение набора требуют подключения.</p><p class="hint">Safari на iPhone не поддерживает веб-вибрацию. Мягкое движение карточек работает без неё. При включённом уменьшении движения анимации отключаются.</p>
+<p class="intro">Занятия без интернета</p><p id="offline-status" role="status">Проверяем возможность сохранения…</p><button id="save-offline" class="save-offline" disabled>Сохранить весь набор</button><button id="reload-offline" class="save-offline" hidden>Открыть обновление</button><h3>На экран Домой</h3><ol><li>Откройте эту страницу в Safari.</li><li>Нажмите «Поделиться» (при необходимости сначала откройте меню страницы). Если пункта «На экран Домой» нет, внизу списка выберите «Изменить действия» и добавьте его.</li><li>Выберите «На экран Домой», включите «Открывать как веб-приложение», если этот переключатель есть, и нажмите «Добавить».</li></ol><p>Сначала откройте приложение с интернетом и нажмите «Сохранить весь набор». Дождитесь подтверждения. После добавления на экран Домой откройте его с иконки и ещё раз проверьте сохранение: Safari и установленное приложение могут хранить данные отдельно.</p><p class="hint">Офлайн-набор хранится только на этом устройстве. iOS может удалить данные при нехватке места; очистка данных сайта также удалит набор. После длительного перерыва проверьте готовность с интернетом. Первое открытие и сохранение набора требуют подключения.</p><p class="hint">Safari на iPhone не поддерживает веб-вибрацию. Мягкое движение карточек работает без неё. Если включить «Уменьшение движения», анимация отключится.</p>
 </section>
 </dialog>
 <noscript><p class="noscript">Для перелистывания карточек и звука включите JavaScript в браузере.</p></noscript>

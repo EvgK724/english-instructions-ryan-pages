@@ -1,5 +1,5 @@
 /* English — шаг за шагом. Only local study assets are cached. */
-const VERSION='20261108-5';
+const VERSION='20261212-1';
 const BASE=self.registration.scope;
 const PREFIX=`english-instructions-offline-${encodeURIComponent(new URL(BASE).pathname)}-`;
 const CACHE=PREFIX+VERSION;

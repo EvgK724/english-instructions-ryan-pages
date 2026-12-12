@@ -11,7 +11,11 @@ function request(worker,type,onProgress){return new Promise((resolve,reject)=>{
 function buttonState(){
   $('save-offline').disabled=saving||!registration;
   $('save-offline').textContent=saving?'Сохраняем…':registration?.waiting?'Скачать обновление':ready&&!currentVersionReady?'Скачать текущую версию':ready?'Проверить сохранение':'Сохранить весь набор';
-  $('offline-shortcut').textContent=ready?'✓ Без интернета':'↓ Сохранить офлайн';
+  const label = saving ? 'Сохраняем…' : registration?.waiting || (ready && !currentVersionReady) ? 'Обновить набор' : ready ? 'Сохранено офлайн' : 'Сохранить офлайн';
+  $('offline-label').textContent = label;
+  $('offline-shortcut').classList.toggle('ready', ready);
+  $('offline-shortcut').setAttribute('aria-label',label);
+  $('offline-shortcut').title = label;
 }
 async function refresh(){
   if(!registration||saving)return;
